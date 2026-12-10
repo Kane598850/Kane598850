@@ -8,6 +8,10 @@ One connected project with two halves: an RC crawler that drives inside a wind t
 
 **The crawler.** A remote-controlled inspection crawler with a 3D-printed body and mounts, designed around my own RC crawler chassis. It carries a 360 camera and a distance readout (an LCD in the camera's view, backed up by a wheel encoder) so every frame can be tied to a distance along the blade.
 
+![The inspection crawler, front view with the camera, LED strips and distance display](images/crawler-front.jpg)
+
+![The inspection crawler, rear view with the tool battery mount](images/crawler-rear.jpg)
+
 **The software.** Turbine Inspect is a Windows desktop app that:
 - imports DJI Osmo 360 clips and converts them to a flat 360 view,
 - reads the distance from the LCD and saves a frame every 0.5 m,
