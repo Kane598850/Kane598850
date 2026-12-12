@@ -20,11 +20,11 @@ One connected project with two halves: an RC crawler that drives inside a wind t
 - runs an AI pre-screen that flags possible damage, which a person then accepts, edits or rejects,
 - organises inspections by region, turbine maker, wind farm and turbine, and exports reports as HTML, PDF or CSV.
 
-![Turbine Inspect viewer showing real internal blade footage, with AI suggestions for review and a time strip of frames](images/inspection-viewer-real.png)
+![Turbine Inspect inspection overview with blade coverage, severity distribution and distance strips, using demo data](images/software-example-1.png)
 
-![Turbine Inspect viewer showing real footage of the inside of a blade](images/inspection-viewer-real-2.png)
+![Turbine Inspect viewer with annotated example damage on a synthetic demo frame](images/software-example-2.png)
 
-*Screenshots show real internal blade inspection footage. The turbine number in the breadcrumb is covered.*
+*Screenshots show the software running on synthetic demo data only.*
 
 ## How I build
 
